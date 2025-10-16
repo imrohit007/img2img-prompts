@@ -601,8 +601,474 @@ The camera angle is slightly low, framing from the knees up, with a portrait len
 ```
 ---
 
+### Prompt 20
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image20.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Transform the attached photo into a cinematic, hyper-realistic full-body portrait while keeping the person’s real face, expression, hairstyle, and overall appearance 100% accurate.
+Depict the subject sitting on a vintage park bench under a warm streetlight at golden hour, focused on a smartphone.
+Outfit: light purple oversized shirt, beige trousers, casual sneakers, glasses, leather wristwatch, and slightly tousled hair.
+Place a flower bouquet beside on the bench. Surround the scene with lush blooming flowers, a cherry blossom tree, dramatic golden clouds, and soft, creamy bokeh in the foreground.
+Include a cable line overhead to enhance realism.
+Render in 8K RAW quality, with shallow depth of field, warm golden highlights, teal shadows, and rich, vivid textures for a cinematic look.
+```
+---
+
+### Prompt 21
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image21.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Transform the attached photo into a realistic urban night scene while keeping the person’s face, hairstyle, and natural identity the same.
+Place him leaning casually against a sleek black car on a wet city street at night.
+He is wearing a black and blue sports jacket, a black t-shirt with a skull print, and black track pants with white stripes.
+In one hand, he holds a green beer bottle, and he looks confidently toward the camera.
+Behind him, include a brightly lit convenience store with glowing neon signs and visible shelves stocked with snacks.
+Make sure the wet pavement reflects the store lights and streetlights, adding depth, color contrast, and a moody cinematic city vibe.
+```
+---
+
+### Prompt 22
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image22.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Transform the attached photo into a cinematic studio portrait while keeping the person’s identity and facial features the same.
+Depict the subject as a rising movie star with a premium, editorial aesthetic.
+Use dramatic studio lighting featuring deep shadows and warm golden highlights to create a high-contrast, filmic look.
+Add a minimal, smoky background with a spotlight effect behind the subject to enhance depth and focus.
+Ensure hyper-realistic detail, smooth tones, and a magazine cover–style finish that radiates the aura of an aesthetic film actor.
+```
+---
+
+### Prompt 23
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image23.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Transform the attached photo into a cinematic portrait while keeping the person’s real face, identity, and natural appearance intact.
+Place the subject standing by a wooden doorway, leaning slightly against the frame in a relaxed pose.
+Position the body angled to the side, with the head turned outward, gazing into the distance with a calm, confident, and thoughtful expression.
+Both hands rest near the waistline, with one hand adjusting the cuff of a white dress shirt in a subtle, elegant gesture.
+The subject is wearing a tailored black suit jacket with structured shoulders, a crisp white shirt with the top button undone, and a loosely knotted black tie for a refined yet relaxed style.
+The suit fabric is matte and sharply cut, reflecting sophistication and elegance.
+Use a dark, shadowy background with warm, subtle lighting to add depth and a cinematic contrast.
+The image should be captured at eye level, resembling an 85mm portrait shot, with a shallow depth of field that keeps the subject in sharp focus and softly blurs the background.
+Apply directional lighting that casts gentle shadows across the face and suit, enhancing textures and creating a moody, stylish, cinematic atmosphere.
+```
+---
+
+### Prompt 24
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image24.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Transform the attached photo into a cinematic portrait, keeping my exact face, facial features, and expression unchanged.
+I am sitting at a wooden table, leaning slightly forward with my right forearm resting on the table. My right hand is relaxed and gently placed over a dark ceramic mug, fingers slightly bent, wearing a bold silver rectangular ring on the ring finger. My left arm is bent and rests casually on the table.
+I wear a dark, slightly loose long-sleeve henley shirt with the top buttons undone, revealing a thin chain necklace and part of my chest. My facial hair is light stubble.
+My gaze is directed to the side, away from the camera, showing a thoughtful and slightly mysterious expression.
+Use dark, minimalist background lighting, with soft moody highlights on my hair and face to create depth and cinematic contrast.
+Capture the image at eye level, simulating an 85mm portrait lens with a shallow depth of field, keeping the focus sharp on my face and upper body while the background remains softly blurred.
+Apply muted, cool color grading with soft shadows to achieve a cinematic, realistic tone.
+```
+---
+
+### Prompt 25
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image25.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Transform the attached photo into a monochrome, editorial-style portrait, keeping the person’s face, identity, and natural features exactly the same.
+Show the subject sitting in a relaxed pose against a plain background, with the body angled slightly forward. The right arm is bent upward, with the hand resting casually on the forehead, fingers framing the side of the face naturally. The left arm stays close to the body.
+The subject looks directly at the camera with a calm yet slightly intense expression, lips gently parted, evoking a moody and introspective feel.
+Outfit: a loose-fitting white T-shirt, slightly wrinkled with subtle distressed details near the chest, and dark denim jeans with one knee bent upward and partly visible.
+The shot should appear eye-level, using a portrait focal length (~85mm) to create a shallow depth of field and a softly blurred background.
+Apply black-and-white toning that enhances contrast, shadow, and texture, giving a cinematic, editorial mood while keeping the look authentic and natural.
+```
+---
+
+### Prompt 26
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image26.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Transform the attached photo into a full-body portrait of me standing outdoors on a rooftop terrace with a softly blurred city skyline in the background. Keep my facial features, hair, and body structure realistic and consistent with the original photo.
+I am standing slightly sideways in the frame, with my body turned at a subtle angle and legs apart in a confident stance. Both of my hands rest casually in the side pockets of my light beige bomber jacket — slightly oversized with a subtle sheen, layered over a white hoodie whose hood rests loosely on my back, with the hoodie’s front pocket visible underneath.
+I’m wearing relaxed-fit light grey joggers with elastic cuffs at the ankles, and clean white sneakers with chunky soles. My head faces forward, eyes looking directly at the camera with a calm and confident expression.
+The photo is captured from a low angle, enhancing height and presence, with a 50mm portrait lens look — natural perspective, shallow depth of field, and softly blurred background. The lighting is soft and diffused, creating a serene, urban, streetwear vibe.
 
 
+```
+---
+
+### Prompt 27
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image27.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Create a photo-style line drawing / ink sketch of a face identical to the uploaded reference image. Keep every facial feature, proportion, and expression exactly the same.
+Use green and white ink tones with intricate, fine line detailing, drawn on a notebook-page style background.
+Show a right hand holding a pen and an eraser near the sketch, as if the artist is still working.
+
+```
+---
+
+### Prompt 28
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image28.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Transform the attached photo into a cinematic street photography scene.
+Preserve the subject’s real face and identity.
+Depict a stylish young man in motion walking or turning in an urban street environment, with a soft motion blur conveying movement.
+Add blurred pedestrians or vehicles in the background, maintaining a shallow depth of field for depth and realism.
+Use natural overcast lighting, soft pastel tones, and a film-like color palette with muted hues.
+The atmosphere should feel editorial, authentic, and cinematic, capturing a candid fashion moment with dynamic energy and subtle emotion.
+
+```
+---
+
+### Prompt 29
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image29.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Transform the attached photo into a candid, cinematic portrait while keeping 100% facial alignment, identity, and natural features of the person.
+Depict him standing casually at a modern subway station, wearing a black jacket and carrying a black backpack.
+He has short, neatly styled hair and a natural, realistic expression, listening to music through white earphones.
+His pose is relaxed, with one hand on his waist, and he’s looking slightly to the side with a calm, introspective vibe.
+In the background, include a metro train with glass doors, a subway route map above, and yellow safety lines on the floor.
+Lighting should be soft and cinematic, enhancing the urban realism and giving a moody yet authentic atmosphere.
+
+```
+---
+
+### Prompt 30
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image30.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Produce a clean, realisIC edit of the man (exact same face and hairstyle from the uploaded photo). He is casually black Toyota Fortuner with the plate "Yasin-Ai." His outriie a simple oversized black-and-white baggy shispared with black-and-white sneakers. His ler-nand rests in his pocket, while his right hand rests lightly on his knee. Behind him, mountains are partially hidden under a veil of thick
+
+```
+---
+
+### Prompt 31
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image31.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+8K hyper-realistic cinematic fashion editorial portrait of a young man with my exact face (100% face lock, no changes, no blur, no distortion), messy hair over eyes, Iying on his back in a field of small dark roses. Wearing a half-unbuttoned black fitted shirt, layered dark green suit, and dark green trousers. Legs extending into the frame of a vintage dark green car with open door beside him. Masculine pose and expression, ultra-detailed textures, cinematic lighting, dramatic shadows,
+
+```
+---
+
+### Prompt 32
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image32.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+8k Ultra-realistic Dramatic studio portrait of me (from uploaded image), centered, facing the camera with an intense stare. High-contrast, cinematic lighting wide angle. A single, intense horizontal band of vivid red light illuminates only the eyes and bridge of the nose; the rest of the subject and hair are plunged into deep, pure shadow/silhouette.
+
+A studio portrait of a young man with dark, slightly tousled hair, looking directly at the camera with an intense expression. He is wearing a dark, possibly black, turtleneck top, which is visible primarily across his shoulders and neck. also he is wearing fl Ferrari helmet. the visor do not have tear-off strip or tear-off film. The background is a plain, neutral light gray color, suggesting a studio setting. the helmet doesn't have tear-off-film on the visor
+
+The most striking feature of the image is the dramatic lighting. A horizontal beam of vivid red light is cast across the man's face, specifically covering his eyes and the bridge of his nose, creating a strong shadow effect. This red light makes his eyes glow slightly and highlights his forehead and the upper part of his face. The rest of his face and body are dimly lit by the overall ambient light of the setting, which is cool-toned and low. The contrast between the bright red stripe and the surrounding darkness and cool tones is very high.
+
+A portrait rendered with high contrast and a dramatic lighting scheme, utilizing a single, intense horizontal band of saturated red light across the subject's eye level, while the rest of the scene is bathed in a uniform, neutral gray or near-black ambient light. The aesthetic is minimalist, focusing on the interplay between deep shadows and the vibrant monochromatic light source, creating a stark, intense mood. The texture is smooth and refined, typical of high-quality digital photography or rendering, with a sharp focus on the illuminated areas. The color palette is dominated by the harsh red and the cool gray/black background, evoking a sense of tension, mystery, or film noir stylization. The composition is centered, emphasizing the subject's face and shoulders within the confined lighting setup.
+
+```
+---
+
+### Prompt 33
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image33.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Ultra-realistic, cinematic 8K full-body portrait of the same young man (using the uploaded face reference exactly, 100% unchanged), leaning stylishly against a shiny black custom modified Continental GT 650 motorcycle. The bike has dual silencer style exhausts, chrome detailing, wide tires, and a clearly visible rear number plate. The man wears an grey shirt and black pants: open-collar shirt, slim trousers, polished shoes, and a thin gold chain on his chest.
+
+```
+---
+
+### Prompt 34
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image34.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Transform the reference photo into a stylish portrait of the person sitting back in a chair in a relaxed pose, with a cool and indifferent expression. One hand rests on the side of the head, while the other hand rests on the armrest of the chair. The person is dressed in a black vintage jersey with a large one-piece skull logo motif, paired with oversized dull black baggy jeans.
+
+```
+---
+
+### Prompt 35
+
+<table>
+<tr>
+<td width="50%">
+
+**Original**
+![Original Image](examples/original.jpg)
+
+</td>
+<td width="50%">
+
+**Transformed**
+![Line Art](examples/image35.png)
+
+</td>
+</tr>
+</table>
+
+**Prompt:**
+```
+Retrato editorial surrealista de alta costura de [persona subida], 100% a juego con la cara, hasta la cintura en agua tranquila, con una gabardina de gran tamaño que cae dramáticamente. Las serpientes hiperrealistas emergen y se trollana su alrededor silbando y brillando bajo la
+
+La fuerte iluminación cinematográfica con sombras profundas mejora el estado de ánimo, sobre un fondo minimalista y neutro.
+
+Texturas ultra detalladas, estética de alta costura, composición editorial, estilo fotorrealista, resolución 8K.
+
+```
+---
 
 ## Repository Structure
 
